@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Backgrounds */
+  --bg-base: #0a0e14;
+  --bg-panel: #11161d;
+  --bg-panel-hover: #161c25;
+  --bg-input: #0d1218;
+
+  /* Borders */
+  --border-subtle: #1f2937;
+  --border-strong: #374151;
+
+  /* Text */
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-tertiary: #6b7280;
+
+  /* Accents */
+  --accent-cyan: #22d3ee;
+  --accent-green: #10b981;
+  --accent-amber: #fbbf24;
+  --accent-red: #ef4444;
+  --accent-purple: #a78bfa;
+  --accent-orange: #fb923c;
+  --accent-blue: #60a5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-inter), Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling - terminal feel */
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* Recharts tooltip override */
+.recharts-tooltip-wrapper {
+  outline: none;
+}
+
+/* Tabular numbers for all mono elements */
+.font-mono {
+  font-variant-numeric: tabular-nums;
+}
